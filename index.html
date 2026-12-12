@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jahid Hasan — Senior Android Developer</title>
-  <meta name="description" content="Jahid Hasan — Senior Android Developer with 5+ years of experience building scalable, high-performance mobile and wearable apps." />
+  <title>Jahid Hasan — Senior Software Engineer · Mobile, Backend & AI</title>
+  <meta name="description" content="Jahid Hasan — Senior Software Engineer with 6+ years of experience building scalable Android, WearOS, KMP, and NestJS cloud telephony systems — powered by agentic AI workflows." />
   <meta name="author" content="Jahid Hasan" />
-  <meta property="og:title" content="Jahid Hasan — Senior Android Developer" />
-  <meta property="og:description" content="5+ years building scalable, high-performance Android & WearOS apps." />
+  <meta property="og:title" content="Jahid Hasan — Senior Software Engineer · Mobile, Backend & AI" />
+  <meta property="og:description" content="6+ years building high-performance mobile & wearable apps, cloud telephony microservices, and AI-native engineering workflows." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -565,10 +565,13 @@
       margin-bottom: 24px;
     }
 
-    .app-showcase.reverse {
-      grid-template-columns: 1fr 1fr;
+    .app-showcase.theme-green {
       background: linear-gradient(135deg, #f4faf6 0%, #e9f5ed 100%);
       border-color: #d4ead9;
+    }
+
+    .app-showcase.reverse {
+      grid-template-columns: 1fr 1fr;
     }
 
     .app-showcase.reverse .app-info { order: 2; }
@@ -809,6 +812,24 @@
       height: 100%;
     }
 
+    .ml-feature.secondary {
+      background: linear-gradient(135deg, #131824 0%, #1e293b 100%);
+      margin-top: 32px;
+      margin-bottom: 0;
+    }
+
+    .ml-feature .ml-badge.ai-badge {
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      border-color: rgba(56, 189, 248, 0.32);
+    }
+
+    .ml-stat-num.ai-accent {
+      color: #38bdf8;
+      font-size: 1.25rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
     .ml-cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -858,8 +879,9 @@
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#apps">Apps</a></li>
-        <li><a href="#ml">AI / ML</a></li>
+        <li><a href="#ml">AI &amp; Agents</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -873,16 +895,15 @@
       </div>
       <h1>
         Hi, I'm Jahid Hasan.<br>
-        <span class="gradient">I build mobile apps that<br>perform under pressure.</span>
+        <span class="gradient">I build apps &amp; systems that<br>perform under pressure.</span>
       </h1>
-      <p class="role">Senior Engineer @ Pinwheel · Mobile · Backend · ML · Product</p>
+      <p class="role">Senior Software Engineer @ Pinwheel · Mobile · Cloud &amp; Telephony · AI Workflows</p>
       <p class="bio">
-        I started in mobile — shipping scalable Android and WearOS apps with offline-first
-        functionality and tight performance budgets — and have since grown across the stack:
-        backend (TypeScript / NestJS), applied machine learning (CNN-based computer vision
-        and speech-to-text systems), AI-assisted development workflows with Claude, and
-        product decisions. I also ship my own apps on the Play Store. Generalist by output,
-        specialist where it counts.
+        I started at the hardware edge — shipping scalable Android, WearOS, and Kotlin Multiplatform
+        apps under tight battery and memory budgets — and now architect across the full stack:
+        production backend microservices (TypeScript / NestJS, VoIP/SIP telephony, automated E911,
+        Stripe billing, AWS Lambda) and AI-native engineering workflows (Claude Code, Gemini, MCP
+        servers, AST knowledge graphs, and autonomous device QA). I also ship my own apps on Google Play.
       </p>
       <div class="hero-actions">
         <a href="#contact" class="btn btn-primary">
@@ -908,43 +929,49 @@
       <div class="about-grid">
         <div>
           <p>
-            I'm a senior engineer based in Dhaka, currently working at <strong style="color: var(--text)">Pinwheel</strong>
-            (Austin, USA) where I build wearable experiences for tens of thousands of users — and
-            increasingly contribute beyond mobile into backend, AI tooling, and product.
+            I'm a Senior Software Engineer based in Dhaka, currently at <strong style="color: var(--text)">Pinwheel</strong>
+            (Austin, USA), where I build across our connected family ecosystem — from constrained
+            smartwatch hardware used by tens of thousands of kids to cloud telephony microservices
+            powering <strong style="color: var(--text)">Pinwheel Home</strong>.
           </p>
           <p>
-            On the mobile side, my work lives at the edge of what hardware can do — squeezing
-            battery life out of wearables, designing motion algorithms from raw accelerometer data,
-            and making apps work offline in remote areas with no signal. On the backend, I work in
-            <strong style="color: var(--text)">TypeScript with NestJS</strong> supporting the Pinwheel Home product.
+            On the client side, my work lives close to the metal — squeezing hours of battery life out
+            of wearables, designing motion algorithms from raw accelerometer streams, parsing raw NMEA
+            GPS sentences, and building offline-first mobile apps. On the cloud side, I architect
+            <strong style="color: var(--text)">TypeScript / NestJS microservices and AWS Lambdas</strong>
+            for real-time SIP/VoIP call approvals, multi-carrier E911 emergency provisioning
+            (SignalWire &amp; RedSky), voicemail notification pipelines, and Stripe cellular billing.
           </p>
           <p>
-            I'm also driving <strong style="color: var(--text)">AI integration into our development lifecycle</strong> —
-            using Claude for peer code review and other tasks — and partnering closely with the
-            product team on feature design, requirements gathering, and ticket scoping.
+            I'm deeply invested in <strong style="color: var(--text)">AI-native software engineering</strong> —
+            orchestrating multi-agent workflows with <strong style="color: var(--text)">Claude Code, Antigravity &amp; Gemini</strong>,
+            connecting models to live context via <strong style="color: var(--text)">MCP servers</strong> and
+            AST knowledge graphs (<strong style="color: var(--text)">Graphify</strong>), enforcing quality with
+            custom agent skills and deterministic hooks, and verifying mobile UIs with autonomous AI
+            device testing (<strong style="color: var(--text)">ARTEMIS</strong>).
           </p>
           <p>
-            Before Pinwheel, I led mobile development at <strong style="color: var(--text)">Monstarlab</strong>,
-            shipped Denmark's #1 podcast platform, and contributed to open-source Kotlin Multiplatform
-            tooling. I spoke at KotlinConf'23 and won MonstarHacks 2024.
+            Before Pinwheel, I led mobile engineering at <strong style="color: var(--text)">Monstarlab</strong>,
+            shipped Denmark's #1 podcast platform, and built open-source Kotlin Multiplatform
+            templates. I spoke at KotlinConf '23 and won MonstarHacks 2024 (AWS Edition).
           </p>
         </div>
         <div class="stats">
           <div class="stat">
-            <div class="stat-num">5+</div>
+            <div class="stat-num">6+</div>
             <div class="stat-label">Years experience</div>
-          </div>
-          <div class="stat">
-            <div class="stat-num">28%</div>
-            <div class="stat-label">Retention boost</div>
           </div>
           <div class="stat">
             <div class="stat-num">20%</div>
             <div class="stat-label">Power efficiency gain</div>
           </div>
           <div class="stat">
-            <div class="stat-num">3+</div>
-            <div class="stat-label">Disciplines (mobile, backend, product)</div>
+            <div class="stat-num">28%</div>
+            <div class="stat-label">Retention boost</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">4+</div>
+            <div class="stat-label">Domains (Mobile, Cloud, AI, Product)</div>
           </div>
         </div>
       </div>
@@ -970,15 +997,16 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
             </div>
-            <div class="job-title">Senior Engineer · Mobile, Backend & Product</div>
+            <div class="job-title">Senior Software Engineer · Mobile, Backend &amp; AI</div>
             <ul>
-              <li><strong>Owned architecture and development</strong> of 5+ mission-critical Watch applications (Launcher, Contacts, Messenger) using Jetpack Compose and MVI, supporting tens of thousands of active users on highly constrained wearable hardware.</li>
-              <li><strong>Led system-wide performance and battery optimization</strong>, resolving 6+ cross-cutting bottlenecks across sensors, networking, location, and background execution — improving power efficiency by up to <strong>20%</strong> and extending daily battery life by 2–3 hours.</li>
-              <li>Designed and implemented a custom <strong>"Raise to Wake" motion algorithm</strong> using accelerometer data, achieving <strong>&gt;95% accuracy</strong> and reducing false activations by ~40%.</li>
-              <li>Re-engineered location tracking with <strong>manual NMEA-based GPS parsing</strong> and motion-aware throttling, improving reliability by ~50%.</li>
-              <li>Expanded into <strong>backend development</strong> in <strong>TypeScript / NestJS</strong>, supporting the Pinwheel Home product alongside mobile work.</li>
-              <li>Drove <strong>AI integration into the development lifecycle</strong> — using Claude for automated peer code review and engineering productivity workflows.</li>
-              <li>Contributed to <strong>product and project management</strong>: shaping product decisions, partnering with the product team on requirements, designing features, and writing engineering tickets.</li>
+              <li><strong>Architected backend microservices in TypeScript / NestJS &amp; AWS Lambda</strong> for the <strong>Pinwheel Home</strong> screen-free landline ecosystem — building real-time SIP/VoIP call approval modes, TLS device registration, multi-tier phone number provisioning with CNAM registration, and idempotent voicemail notification pipelines.</li>
+              <li><strong>Engineered automated E911 emergency provisioning</strong>, designing a dynamic multi-carrier routing engine (<strong>SignalWire &amp; RedSky</strong> across US &amp; Canada) for real-time address validation, emergency compliance, carrier balance/inventory monitoring, and proactive Slack alerting.</li>
+              <li><strong>Streamlined cellular &amp; VoIP subscription billing</strong> via <strong>Stripe</strong> integrations, handling multi-plan invoice calculations, automated tax/fee line items, subscription schedule rollovers, and webhook status reconciliations.</li>
+              <li><strong>Operationalized agentic AI across the engineering lifecycle</strong> — integrating <strong>Claude Code, Gemini / Antigravity, MCP servers</strong>, AST codebase knowledge graphs (<strong>Graphify</strong>), custom agent skills &amp; lint/format hooks, automated peer PR reviews, and AI-driven mobile device verification (<strong>ARTEMIS</strong>).</li>
+              <li><strong>Owned architecture and development</strong> of 5+ mission-critical Watch applications (Launcher, Contacts, Messenger) using <strong>Jetpack Compose</strong> and <strong>MVI</strong>, supporting tens of thousands of active users on highly constrained wearable hardware.</li>
+              <li><strong>Led system-wide wearable performance and battery optimization</strong>, resolving 6+ cross-cutting bottlenecks across sensors, networking, location, and background execution — improving power efficiency by up to <strong>20%</strong> and extending daily battery life by 2–3 hours.</li>
+              <li><strong>Engineered sensor &amp; location algorithms</strong>: built a custom <strong>"Raise to Wake"</strong> accelerometer algorithm (<strong>&gt;95% accuracy</strong>, ~40% fewer false activations) and re-engineered location tracking via manual <strong>NMEA GPS parsing</strong> with motion-aware throttling (<strong>+50% reliability</strong>).</li>
+              <li><strong>Partnered with product leadership</strong> to shape product decisions, translate child-safety and telecom compliance requirements into technical specifications, and author sprint-ready engineering epics.</li>
             </ul>
           </div>
         </div>
@@ -1050,7 +1078,227 @@
       <div class="section-label">// Apps on Play Store</div>
       <h2 class="section-title">Personal apps, shipping to real users.</h2>
 
-      <div class="app-showcase">
+      <!-- DataShield showcase -->
+      <div class="app-showcase theme-green">
+        <div class="app-info">
+          <div class="app-badges">
+            <span class="badge badge-live">● Live on Google Play</span>
+            <span class="badge badge-platform">Android</span>
+            <span class="badge badge-platform">v1.0.0</span>
+          </div>
+          <h3>
+            <span class="app-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+                <defs>
+                  <clipPath id="shieldClipDS">
+                    <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z"></path>
+                  </clipPath>
+                </defs>
+                <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z" fill="#0E1311"></path>
+                <g clip-path="url(#shieldClipDS)">
+                  <rect x="0" y="14" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
+                  <rect x="0" y="22" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.5"></rect>
+                  <rect x="0" y="30" width="22" height="2.4" rx="1.2" fill="#6EE7A3"></rect>
+                  <rect x="40" y="30" width="24" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
+                  <rect x="0" y="38" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.5"></rect>
+                  <rect x="0" y="46" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
+                  <rect x="28" y="26" width="2" height="10" rx="1" fill="#6EE7A3"></rect>
+                </g>
+                <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z" fill="none" stroke="#6EE7A3" stroke-width="1.5" stroke-linejoin="round" opacity="0.9"></path>
+              </svg>
+            </span>
+            DataShield
+          </h3>
+          <p class="tagline">
+            The only <strong style="color: var(--text)">local firewall</strong> that can't spy on you. Take total
+            control of mobile data, extend battery life, and protect privacy — all on-device,
+            zero permissions.
+          </p>
+
+          <ul class="app-features">
+            <li><strong style="color: var(--text)">Smart local firewall</strong> — block any app from mobile data or Wi-Fi with a single tap</li>
+            <li><strong style="color: var(--text)">Set-and-forget Rules</strong> — Sleep, Deep Work, Roaming Shield profiles trigger by time, network, battery, or context</li>
+            <li>Real-time stats showing exactly which apps consume the most data</li>
+            <li>Roaming Shield instantly blocks heavy background data abroad to avoid surprise charges</li>
+            <li>Battery saver: blocks unnecessary background traffic to extend daily life</li>
+            <li><strong style="color: var(--text)">Privacy-first architecture</strong> — traffic data never leaves the device</li>
+          </ul>
+
+          <div class="app-tags">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Jetpack Compose</span>
+            <span class="tag">Android VPN Service</span>
+            <span class="tag">Coroutines</span>
+            <span class="tag">Local-First</span>
+            <span class="tag">Material 3</span>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://play.google.com/store/apps/details?id=com.orghasan.datasaver" target="_blank" rel="noopener" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a.996.996 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.532-3.533l2.62 1.516a1 1 0 010 1.732l-2.808 1.625-2.451-2.451 2.639-2.422zM5.864 2.658L16.802 8.99l-2.302 2.302L5.864 2.658z"/></svg>
+              View on Google Play
+            </a>
+          </div>
+        </div>
+
+        <div class="app-mockup" aria-hidden="true">
+          <!-- DataSaver Home screen mockup -->
+          <div class="phone-frame left">
+            <div class="phone-screen">
+              <svg viewBox="0 0 200 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;">
+                <rect width="200" height="420" fill="#f4f6f4"/>
+                <text x="14" y="16" font-family="Inter,sans-serif" font-size="8" fill="#1f2937" font-weight="600">6:29</text>
+                <circle cx="170" cy="14" r="3" fill="#22c55e"/>
+                <text x="176" y="17" font-family="Inter,sans-serif" font-size="6" fill="#fff" font-weight="700">100</text>
+
+                <!-- Header -->
+                <text x="100" y="44" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#1f1f1f" text-anchor="middle">DataSaver</text>
+                <text x="100" y="56" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1" text-anchor="middle" letter-spacing="0.5">LOCAL · ZERO PERMISSIONS</text>
+                <text x="184" y="50" font-size="10" text-anchor="middle">⚙</text>
+
+                <!-- Status card -->
+                <rect x="10" y="68" width="180" height="118" rx="14" fill="#fff"/>
+                <rect x="18" y="76" width="58" height="14" rx="7" fill="#fee2e2"/>
+                <text x="22" y="86" font-size="6">🛡</text>
+                <text x="32" y="86" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#dc2626" letter-spacing="0.3">INACTIVE</text>
+                <text x="178" y="86" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1" text-anchor="end">v1.0.0</text>
+
+                <text x="18" y="108" font-family="Inter,sans-serif" font-size="11" font-weight="800" fill="#1f1f1f">Firewall disabled</text>
+                <text x="18" y="124" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Traffic is not being filtered.</text>
+                <text x="18" y="132" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Apps can access network freely.</text>
+
+                <!-- Enable button -->
+                <rect x="18" y="146" width="164" height="28" rx="14" fill="#22c55e"/>
+                <text x="76" y="164" font-size="7" fill="#fff">▶</text>
+                <text x="105" y="164" font-family="Inter,sans-serif" font-size="8" font-weight="700" fill="#fff">Enable Protection</text>
+
+                <!-- Stats cards -->
+                <rect x="10" y="194" width="86" height="50" rx="12" fill="#fff"/>
+                <text x="18" y="208" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#a1a1a1" letter-spacing="0.5">BLOCKED</text>
+                <text x="18" y="232" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#1f1f1f">0 B</text>
+
+                <rect x="104" y="194" width="86" height="50" rx="12" fill="#fff"/>
+                <text x="112" y="208" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#a1a1a1" letter-spacing="0.5">ALLOWED</text>
+                <text x="112" y="232" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#22c55e">0 B</text>
+
+                <!-- Chart card -->
+                <rect x="10" y="252" width="180" height="130" rx="12" fill="#fff"/>
+                <text x="18" y="268" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#1f1f1f">Traffic blocked · last 24h</text>
+                <text x="182" y="268" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#1f1f1f" text-anchor="end">Week ▾</text>
+                <text x="18" y="278" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1" letter-spacing="0.3">MB/HOUR · peak 3.1 @ 08:00</text>
+
+                <!-- Bars -->
+                <rect x="20"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
+                <rect x="28"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
+                <rect x="36"  y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
+                <rect x="44"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
+                <rect x="52"  y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
+                <rect x="60"  y="346" width="4" height="10" rx="1" fill="#bfe3c8"/>
+                <rect x="68"  y="335" width="4" height="21" rx="1" fill="#a4d9b1"/>
+                <rect x="76"  y="320" width="4" height="36" rx="1" fill="#a4d9b1"/>
+                <rect x="84"  y="296" width="4" height="60" rx="1" fill="#22c55e"/>
+                <rect x="92"  y="316" width="4" height="40" rx="1" fill="#a4d9b1"/>
+                <rect x="100" y="324" width="4" height="32" rx="1" fill="#a4d9b1"/>
+                <rect x="108" y="316" width="4" height="40" rx="1" fill="#a4d9b1"/>
+                <rect x="116" y="328" width="4" height="28" rx="1" fill="#bfe3c8"/>
+                <rect x="124" y="324" width="4" height="32" rx="1" fill="#a4d9b1"/>
+                <rect x="132" y="328" width="4" height="28" rx="1" fill="#bfe3c8"/>
+                <rect x="140" y="338" width="4" height="18" rx="1" fill="#bfe3c8"/>
+                <rect x="148" y="340" width="4" height="16" rx="1" fill="#bfe3c8"/>
+                <rect x="156" y="340" width="4" height="16" rx="1" fill="#bfe3c8"/>
+                <rect x="164" y="346" width="4" height="10" rx="1" fill="#bfe3c8"/>
+                <rect x="172" y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
+                <rect x="180" y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
+
+                <text x="20"  y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">00</text>
+                <text x="68"  y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">06</text>
+                <text x="116" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">12</text>
+                <text x="156" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">18</text>
+                <text x="180" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">23</text>
+
+                <!-- Bottom nav -->
+                <rect x="10" y="392" width="180" height="22" rx="11" fill="#fff"/>
+                <rect x="14" y="396" width="40" height="14" rx="7" fill="#dcfce7"/>
+                <text x="34" y="406" font-size="8" text-anchor="middle">🛡</text>
+                <text x="78" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">▦</text>
+                <text x="120" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⚡</text>
+                <text x="166" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⏱</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- DataSaver Rules screen mockup -->
+          <div class="phone-frame right">
+            <div class="phone-screen">
+              <svg viewBox="0 0 200 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;">
+                <rect width="200" height="420" fill="#f4f6f4"/>
+                <text x="14" y="16" font-family="Inter,sans-serif" font-size="8" fill="#1f2937" font-weight="600">6:31</text>
+                <circle cx="170" cy="14" r="3" fill="#22c55e"/>
+                <text x="176" y="17" font-family="Inter,sans-serif" font-size="6" fill="#fff" font-weight="700">100</text>
+
+                <!-- Header -->
+                <text x="14" y="48" font-family="Inter,sans-serif" font-size="18" font-weight="800" fill="#1f1f1f">Rules</text>
+                <text x="14" y="62" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Set-and-forget profiles that</text>
+                <text x="14" y="71" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">switch by time or context</text>
+                <rect x="142" y="38" width="48" height="20" rx="10" fill="#dcfce7"/>
+                <text x="148" y="51" font-size="9" fill="#22c55e">+</text>
+                <text x="158" y="51" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#22c55e">New</text>
+
+                <!-- Sleep rule (active) -->
+                <rect x="10" y="86" width="180" height="78" rx="12" fill="#fff" stroke="#22c55e" stroke-width="1.2"/>
+                <rect x="18" y="94" width="20" height="20" rx="6" fill="#dcfce7"/>
+                <text x="28" y="109" font-size="11" text-anchor="middle">🌙</text>
+                <text x="44" y="106" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Sleep</text>
+                <rect x="160" y="94" width="22" height="12" rx="6" fill="#22c55e"/>
+                <circle cx="176" cy="100" r="4" fill="#fff"/>
+                <text x="44" y="124" font-family="JetBrains Mono,monospace" font-size="6.5" fill="#22c55e" font-weight="700">23:00 - 07:00</text>
+                <text x="44" y="138" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Block all apps except</text>
+                <text x="44" y="146" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Messages &amp; Alarm</text>
+                <text x="44" y="158" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 42 apps scoped</text>
+
+                <!-- Deep Work rule (inactive) -->
+                <rect x="10" y="172" width="180" height="78" rx="12" fill="#fff"/>
+                <rect x="18" y="180" width="20" height="20" rx="6" fill="#f4f4f4"/>
+                <text x="28" y="195" font-size="9" text-anchor="middle">💼</text>
+                <text x="44" y="192" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Deep Work</text>
+                <rect x="160" y="180" width="22" height="12" rx="6" fill="#d4d4d4"/>
+                <circle cx="166" cy="186" r="4" fill="#fff"/>
+                <text x="44" y="210" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1">Mon-Fri · 9:00 - 12:00</text>
+                <text x="44" y="224" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Only work apps allowed</text>
+                <text x="44" y="244" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 9 apps scoped</text>
+
+                <!-- Roaming rule (inactive) -->
+                <rect x="10" y="258" width="180" height="78" rx="12" fill="#fff"/>
+                <rect x="18" y="266" width="20" height="20" rx="6" fill="#f4f4f4"/>
+                <text x="28" y="281" font-size="9" text-anchor="middle">📡</text>
+                <text x="44" y="278" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Roaming</text>
+                <rect x="160" y="266" width="22" height="12" rx="6" fill="#d4d4d4"/>
+                <circle cx="166" cy="272" r="4" fill="#fff"/>
+                <text x="44" y="296" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1">When on mobile data abroad</text>
+                <text x="44" y="310" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Block background data</text>
+                <text x="44" y="330" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 54 apps scoped</text>
+
+                <!-- Add rule -->
+                <rect x="10" y="344" width="180" height="40" rx="12" fill="#fff" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+                <text x="22" y="367" font-size="11" fill="#a1a1a1">+</text>
+                <text x="36" y="362" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Build your own. Trigger on</text>
+                <text x="36" y="372" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">time, Wi-Fi, battery, roaming.</text>
+
+                <!-- Bottom nav -->
+                <rect x="10" y="392" width="180" height="22" rx="11" fill="#fff"/>
+                <text x="34" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">🛡</text>
+                <text x="78" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">▦</text>
+                <text x="120" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⚡</text>
+                <rect x="148" y="396" width="38" height="14" rx="7" fill="#dcfce7"/>
+                <text x="167" y="406" font-size="8" fill="#22c55e" text-anchor="middle">⏱</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LittleStars showcase -->
+      <div class="app-showcase reverse">
         <div class="app-info">
           <div class="app-badges">
             <span class="badge badge-live">● Live on Google Play</span>
@@ -1232,237 +1480,142 @@
           </div>
         </div>
       </div>
-
-      <!-- DataShield showcase -->
-      <div class="app-showcase reverse">
-        <div class="app-mockup" aria-hidden="true">
-          <!-- DataSaver Home screen mockup -->
-          <div class="phone-frame left">
-            <div class="phone-screen">
-              <svg viewBox="0 0 200 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;">
-                <rect width="200" height="420" fill="#f4f6f4"/>
-                <text x="14" y="16" font-family="Inter,sans-serif" font-size="8" fill="#1f2937" font-weight="600">6:29</text>
-                <circle cx="170" cy="14" r="3" fill="#22c55e"/>
-                <text x="176" y="17" font-family="Inter,sans-serif" font-size="6" fill="#fff" font-weight="700">100</text>
-
-                <!-- Header -->
-                <text x="100" y="44" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#1f1f1f" text-anchor="middle">DataSaver</text>
-                <text x="100" y="56" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1" text-anchor="middle" letter-spacing="0.5">LOCAL · ZERO PERMISSIONS</text>
-                <text x="184" y="50" font-size="10" text-anchor="middle">⚙</text>
-
-                <!-- Status card -->
-                <rect x="10" y="68" width="180" height="118" rx="14" fill="#fff"/>
-                <rect x="18" y="76" width="58" height="14" rx="7" fill="#fee2e2"/>
-                <text x="22" y="86" font-size="6">🛡</text>
-                <text x="32" y="86" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#dc2626" letter-spacing="0.3">INACTIVE</text>
-                <text x="178" y="86" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1" text-anchor="end">v1.0.0</text>
-
-                <text x="18" y="108" font-family="Inter,sans-serif" font-size="11" font-weight="800" fill="#1f1f1f">Firewall disabled</text>
-                <text x="18" y="124" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Traffic is not being filtered.</text>
-                <text x="18" y="132" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Apps can access network freely.</text>
-
-                <!-- Enable button -->
-                <rect x="18" y="146" width="164" height="28" rx="14" fill="#22c55e"/>
-                <text x="76" y="164" font-size="7" fill="#fff">▶</text>
-                <text x="105" y="164" font-family="Inter,sans-serif" font-size="8" font-weight="700" fill="#fff">Enable Protection</text>
-
-                <!-- Stats cards -->
-                <rect x="10" y="194" width="86" height="50" rx="12" fill="#fff"/>
-                <text x="18" y="208" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#a1a1a1" letter-spacing="0.5">BLOCKED</text>
-                <text x="18" y="232" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#1f1f1f">0 B</text>
-
-                <rect x="104" y="194" width="86" height="50" rx="12" fill="#fff"/>
-                <text x="112" y="208" font-family="JetBrains Mono,monospace" font-size="6" font-weight="700" fill="#a1a1a1" letter-spacing="0.5">ALLOWED</text>
-                <text x="112" y="232" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#22c55e">0 B</text>
-
-                <!-- Chart card -->
-                <rect x="10" y="252" width="180" height="130" rx="12" fill="#fff"/>
-                <text x="18" y="268" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#1f1f1f">Traffic blocked · last 24h</text>
-                <text x="182" y="268" font-family="Inter,sans-serif" font-size="7" font-weight="700" fill="#1f1f1f" text-anchor="end">Week ▾</text>
-                <text x="18" y="278" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1" letter-spacing="0.3">MB/HOUR · peak 3.1 @ 08:00</text>
-
-                <!-- Bars -->
-                <rect x="20"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
-                <rect x="28"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
-                <rect x="36"  y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
-                <rect x="44"  y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
-                <rect x="52"  y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
-                <rect x="60"  y="346" width="4" height="10" rx="1" fill="#bfe3c8"/>
-                <rect x="68"  y="335" width="4" height="21" rx="1" fill="#a4d9b1"/>
-                <rect x="76"  y="320" width="4" height="36" rx="1" fill="#a4d9b1"/>
-                <rect x="84"  y="296" width="4" height="60" rx="1" fill="#22c55e"/>
-                <rect x="92"  y="316" width="4" height="40" rx="1" fill="#a4d9b1"/>
-                <rect x="100" y="324" width="4" height="32" rx="1" fill="#a4d9b1"/>
-                <rect x="108" y="316" width="4" height="40" rx="1" fill="#a4d9b1"/>
-                <rect x="116" y="328" width="4" height="28" rx="1" fill="#bfe3c8"/>
-                <rect x="124" y="324" width="4" height="32" rx="1" fill="#a4d9b1"/>
-                <rect x="132" y="328" width="4" height="28" rx="1" fill="#bfe3c8"/>
-                <rect x="140" y="338" width="4" height="18" rx="1" fill="#bfe3c8"/>
-                <rect x="148" y="340" width="4" height="16" rx="1" fill="#bfe3c8"/>
-                <rect x="156" y="340" width="4" height="16" rx="1" fill="#bfe3c8"/>
-                <rect x="164" y="346" width="4" height="10" rx="1" fill="#bfe3c8"/>
-                <rect x="172" y="348" width="4" height="8"  rx="1" fill="#bfe3c8"/>
-                <rect x="180" y="350" width="4" height="6"  rx="1" fill="#bfe3c8"/>
-
-                <text x="20"  y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">00</text>
-                <text x="68"  y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">06</text>
-                <text x="116" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">12</text>
-                <text x="156" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">18</text>
-                <text x="180" y="372" font-family="JetBrains Mono,monospace" font-size="5" fill="#a1a1a1">23</text>
-
-                <!-- Bottom nav -->
-                <rect x="10" y="392" width="180" height="22" rx="11" fill="#fff"/>
-                <rect x="14" y="396" width="40" height="14" rx="7" fill="#dcfce7"/>
-                <text x="34" y="406" font-size="8" text-anchor="middle">🛡</text>
-                <text x="78" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">▦</text>
-                <text x="120" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⚡</text>
-                <text x="166" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⏱</text>
-              </svg>
-            </div>
-          </div>
-
-          <!-- DataSaver Rules screen mockup -->
-          <div class="phone-frame right">
-            <div class="phone-screen">
-              <svg viewBox="0 0 200 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;">
-                <rect width="200" height="420" fill="#f4f6f4"/>
-                <text x="14" y="16" font-family="Inter,sans-serif" font-size="8" fill="#1f2937" font-weight="600">6:31</text>
-                <circle cx="170" cy="14" r="3" fill="#22c55e"/>
-                <text x="176" y="17" font-family="Inter,sans-serif" font-size="6" fill="#fff" font-weight="700">100</text>
-
-                <!-- Header -->
-                <text x="14" y="48" font-family="Inter,sans-serif" font-size="18" font-weight="800" fill="#1f1f1f">Rules</text>
-                <text x="14" y="62" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">Set-and-forget profiles that</text>
-                <text x="14" y="71" font-family="Inter,sans-serif" font-size="6" fill="#6b6b6b">switch by time or context</text>
-                <rect x="142" y="38" width="48" height="20" rx="10" fill="#dcfce7"/>
-                <text x="148" y="51" font-size="9" fill="#22c55e">+</text>
-                <text x="158" y="51" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#22c55e">New</text>
-
-                <!-- Sleep rule (active) -->
-                <rect x="10" y="86" width="180" height="78" rx="12" fill="#fff" stroke="#22c55e" stroke-width="1.2"/>
-                <rect x="18" y="94" width="20" height="20" rx="6" fill="#dcfce7"/>
-                <text x="28" y="109" font-size="11" text-anchor="middle">🌙</text>
-                <text x="44" y="106" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Sleep</text>
-                <rect x="160" y="94" width="22" height="12" rx="6" fill="#22c55e"/>
-                <circle cx="176" cy="100" r="4" fill="#fff"/>
-                <text x="44" y="124" font-family="JetBrains Mono,monospace" font-size="6.5" fill="#22c55e" font-weight="700">23:00 - 07:00</text>
-                <text x="44" y="138" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Block all apps except</text>
-                <text x="44" y="146" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Messages &amp; Alarm</text>
-                <text x="44" y="158" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 42 apps scoped</text>
-
-                <!-- Deep Work rule (inactive) -->
-                <rect x="10" y="172" width="180" height="78" rx="12" fill="#fff"/>
-                <rect x="18" y="180" width="20" height="20" rx="6" fill="#f4f4f4"/>
-                <text x="28" y="195" font-size="9" text-anchor="middle">💼</text>
-                <text x="44" y="192" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Deep Work</text>
-                <rect x="160" y="180" width="22" height="12" rx="6" fill="#d4d4d4"/>
-                <circle cx="166" cy="186" r="4" fill="#fff"/>
-                <text x="44" y="210" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1">Mon-Fri · 9:00 - 12:00</text>
-                <text x="44" y="224" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Only work apps allowed</text>
-                <text x="44" y="244" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 9 apps scoped</text>
-
-                <!-- Roaming rule (inactive) -->
-                <rect x="10" y="258" width="180" height="78" rx="12" fill="#fff"/>
-                <rect x="18" y="266" width="20" height="20" rx="6" fill="#f4f4f4"/>
-                <text x="28" y="281" font-size="9" text-anchor="middle">📡</text>
-                <text x="44" y="278" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="#1f1f1f">Roaming</text>
-                <rect x="160" y="266" width="22" height="12" rx="6" fill="#d4d4d4"/>
-                <circle cx="166" cy="272" r="4" fill="#fff"/>
-                <text x="44" y="296" font-family="JetBrains Mono,monospace" font-size="6" fill="#a1a1a1">When on mobile data abroad</text>
-                <text x="44" y="310" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Block background data</text>
-                <text x="44" y="330" font-family="JetBrains Mono,monospace" font-size="5.5" fill="#a1a1a1">▦ 54 apps scoped</text>
-
-                <!-- Add rule -->
-                <rect x="10" y="344" width="180" height="40" rx="12" fill="#fff" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-                <text x="22" y="367" font-size="11" fill="#a1a1a1">+</text>
-                <text x="36" y="362" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">Build your own. Trigger on</text>
-                <text x="36" y="372" font-family="Inter,sans-serif" font-size="6.5" fill="#1f1f1f">time, Wi-Fi, battery, roaming.</text>
-
-                <!-- Bottom nav -->
-                <rect x="10" y="392" width="180" height="22" rx="11" fill="#fff"/>
-                <text x="34" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">🛡</text>
-                <text x="78" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">▦</text>
-                <text x="120" y="406" font-size="7" fill="#a1a1a1" text-anchor="middle">⚡</text>
-                <rect x="148" y="396" width="38" height="14" rx="7" fill="#dcfce7"/>
-                <text x="167" y="406" font-size="8" fill="#22c55e" text-anchor="middle">⏱</text>
-              </svg>
-            </div>
-          </div>
-        </div>
-
-        <div class="app-info">
-          <div class="app-badges">
-            <span class="badge badge-live">● Live on Google Play</span>
-            <span class="badge badge-platform">Android</span>
-            <span class="badge badge-platform">v1.0.0</span>
-          </div>
-          <h3>
-            <span class="app-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-                <defs>
-                  <clipPath id="shieldClipDS">
-                    <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z"></path>
-                  </clipPath>
-                </defs>
-                <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z" fill="#0E1311"></path>
-                <g clip-path="url(#shieldClipDS)">
-                  <rect x="0" y="14" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
-                  <rect x="0" y="22" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.5"></rect>
-                  <rect x="0" y="30" width="22" height="2.4" rx="1.2" fill="#6EE7A3"></rect>
-                  <rect x="40" y="30" width="24" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
-                  <rect x="0" y="38" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.5"></rect>
-                  <rect x="0" y="46" width="64" height="2.4" rx="1.2" fill="#6EE7A3" opacity="0.28"></rect>
-                  <rect x="28" y="26" width="2" height="10" rx="1" fill="#6EE7A3"></rect>
-                </g>
-                <path d="M32 4 L56 12 L56 30 C56 44 46 54 32 60 C18 54 8 44 8 30 L8 12 Z" fill="none" stroke="#6EE7A3" stroke-width="1.5" stroke-linejoin="round" opacity="0.9"></path>
-              </svg>
-            </span>
-            DataShield
-          </h3>
-          <p class="tagline">
-            The only <strong style="color: var(--text)">local firewall</strong> that can't spy on you. Take total
-            control of mobile data, extend battery life, and protect privacy — all on-device,
-            zero permissions.
-          </p>
-
-          <ul class="app-features">
-            <li><strong style="color: var(--text)">Smart local firewall</strong> — block any app from mobile data or Wi-Fi with a single tap</li>
-            <li><strong style="color: var(--text)">Set-and-forget Rules</strong> — Sleep, Deep Work, Roaming Shield profiles trigger by time, network, battery, or context</li>
-            <li>Real-time stats showing exactly which apps consume the most data</li>
-            <li>Roaming Shield instantly blocks heavy background data abroad to avoid surprise charges</li>
-            <li>Battery saver: blocks unnecessary background traffic to extend daily life</li>
-            <li><strong style="color: var(--text)">Privacy-first architecture</strong> — traffic data never leaves the device</li>
-          </ul>
-
-          <div class="app-tags">
-            <span class="tag">Kotlin</span>
-            <span class="tag">Jetpack Compose</span>
-            <span class="tag">Android VPN Service</span>
-            <span class="tag">Coroutines</span>
-            <span class="tag">Local-First</span>
-            <span class="tag">Material 3</span>
-          </div>
-
-          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="https://play.google.com/store/apps/details?id=com.orghasan.datasaver" target="_blank" rel="noopener" class="btn btn-primary">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a.996.996 0 01.609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.532-3.533l2.62 1.516a1 1 0 010 1.732l-2.808 1.625-2.451-2.451 2.639-2.422zM5.864 2.658L16.802 8.99l-2.302 2.302L5.864 2.658z"/></svg>
-              View on Google Play
-            </a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
   <section id="ml">
     <div class="container">
-      <div class="section-label">// AI & Machine Learning</div>
-      <h2 class="section-title">Building with ML, not just on top of it.</h2>
+      <div class="section-label">// AI, Agents &amp; Machine Learning</div>
+      <h2 class="section-title">AI-native in production. Grounded in real ML.</h2>
 
+      <!-- Agentic AI Engineering Feature -->
       <div class="ml-feature">
         <div>
-          <div class="ml-badge">● Featured ML Project</div>
-          <h3>Communicator for the Deaf & Mute</h3>
+          <div class="ml-badge ai-badge">● AI-Native Engineering Stack</div>
+          <h3>Agentic Development, MCP Context &amp; Autonomous QA</h3>
+          <p class="ml-desc">
+            I treat AI not as autocomplete, but as a structured systems multiplier. Across multi-repo
+            mobile and cloud codebases, I orchestrate coding agents grounded in AST knowledge graphs,
+            Model Context Protocol (MCP) servers, reusable domain skills, deterministic hooks, and
+            real-device verification loops — shipping faster with stricter engineering guarantees.
+          </p>
+
+          <div class="ml-stats">
+            <div class="ml-stat">
+              <div class="ml-stat-num ai-accent">MCP + AST</div>
+              <div class="ml-stat-label">Graphify codebase knowledge graphs</div>
+            </div>
+            <div class="ml-stat">
+              <div class="ml-stat-num ai-accent">Multi-Agent</div>
+              <div class="ml-stat-label">Claude Code · Antigravity · Gemini</div>
+            </div>
+            <div class="ml-stat">
+              <div class="ml-stat-num ai-accent">Closed-Loop</div>
+              <div class="ml-stat-label">ARTEMIS + ADB real-device mobile QA</div>
+            </div>
+            <div class="ml-stat">
+              <div class="ml-stat-num ai-accent">Guardrailed</div>
+              <div class="ml-stat-label">Custom skills, hooks &amp; PR reviews</div>
+            </div>
+          </div>
+
+          <div class="ml-tags">
+            <span class="tag">Claude Code</span>
+            <span class="tag">Google Antigravity</span>
+            <span class="tag">Gemini</span>
+            <span class="tag">Model Context Protocol (MCP)</span>
+            <span class="tag">Graphify AST</span>
+            <span class="tag">ARTEMIS Mobile QA</span>
+            <span class="tag">Custom Agent Skills</span>
+            <span class="tag">Deterministic Hooks</span>
+            <span class="tag">AI Code Review</span>
+          </div>
+        </div>
+
+        <div class="ml-visual">
+          <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="aiCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#4ade80"/>
+              </linearGradient>
+            </defs>
+            <!-- Orbit rings -->
+            <circle cx="160" cy="160" r="112" fill="none" stroke="rgba(56, 189, 248, 0.16)" stroke-width="1" stroke-dasharray="4 4"/>
+            <circle cx="160" cy="160" r="72" fill="none" stroke="rgba(74, 222, 128, 0.22)" stroke-width="1"/>
+
+            <!-- Connectors -->
+            <g stroke="rgba(56, 189, 248, 0.35)" stroke-width="1.4" fill="none">
+              <line x1="160" y1="54" x2="160" y2="122"/>
+              <line x1="262" y1="160" x2="198" y2="160"/>
+              <line x1="160" y1="266" x2="160" y2="198"/>
+              <line x1="58" y1="160" x2="122" y2="160"/>
+              <line x1="86" y1="86" x2="132" y2="132"/>
+              <line x1="234" y1="86" x2="188" y2="132"/>
+              <line x1="86" y1="234" x2="132" y2="188"/>
+              <line x1="234" y1="234" x2="188" y2="188"/>
+            </g>
+
+            <!-- Central Agent Hub -->
+            <rect x="118" y="122" width="84" height="76" rx="16" fill="#0f172a" stroke="url(#aiCoreGrad)" stroke-width="2"/>
+            <text x="160" y="154" fill="#f8fafc" font-size="11" text-anchor="middle" font-family="JetBrains Mono" font-weight="700">AGENT</text>
+            <text x="160" y="170" fill="#38bdf8" font-size="9" text-anchor="middle" font-family="JetBrains Mono">Claude · MCP</text>
+            <text x="160" y="185" fill="#4ade80" font-size="8" text-anchor="middle" font-family="JetBrains Mono">Verified Loop</text>
+
+            <!-- Satellite Nodes -->
+            <rect x="116" y="24" width="88" height="30" rx="8" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(56, 189, 248, 0.4)"/>
+            <text x="160" y="43" fill="#e2e8f0" font-size="9.5" text-anchor="middle" font-family="JetBrains Mono">AST Graphify</text>
+
+            <rect x="234" y="145" width="76" height="30" rx="8" fill="rgba(74, 222, 128, 0.12)" stroke="rgba(74, 222, 128, 0.4)"/>
+            <text x="272" y="164" fill="#e2e8f0" font-size="9.5" text-anchor="middle" font-family="JetBrains Mono">ARTEMIS QA</text>
+
+            <rect x="114" y="266" width="92" height="30" rx="8" fill="rgba(74, 222, 128, 0.12)" stroke="rgba(74, 222, 128, 0.4)"/>
+            <text x="160" y="285" fill="#e2e8f0" font-size="9.5" text-anchor="middle" font-family="JetBrains Mono">PR + CI Hooks</text>
+
+            <rect x="10" y="145" width="76" height="30" rx="8" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(56, 189, 248, 0.4)"/>
+            <text x="48" y="164" fill="#e2e8f0" font-size="9.5" text-anchor="middle" font-family="JetBrains Mono">SKILL.md</text>
+
+            <!-- Corner dots -->
+            <circle cx="86" cy="86" r="6" fill="#38bdf8" opacity="0.85"/>
+            <circle cx="234" cy="86" r="6" fill="#4ade80" opacity="0.85"/>
+            <circle cx="86" cy="234" r="6" fill="#4ade80" opacity="0.85"/>
+            <circle cx="234" cy="234" r="6" fill="#38bdf8" opacity="0.85"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="ml-cards">
+        <div class="ml-card">
+          <h4>🕸️ AST Knowledge Graphs (Graphify)</h4>
+          <p>Index polyglot services into an AST knowledge graph queried via MCP — giving coding agents scoped dependency paths and blast-radius awareness instead of noisy full-repo grep.</p>
+        </div>
+        <div class="ml-card">
+          <h4>🛠️ Custom Skills, Rules &amp; Hooks</h4>
+          <p>Author reusable agent skills (Gradle library upgrades, Firebase security rule audits, Xcode SwiftPM wiring, token compression) backed by strict repo rules and deterministic post-edit hooks.</p>
+        </div>
+        <div class="ml-card">
+          <h4>📱 Autonomous Device QA (ARTEMIS)</h4>
+          <p>Drive closed-loop mobile verification on physical Android devices and emulators via MCP + ADB — grounding live UI hierarchies before generating resilient automated tests.</p>
+        </div>
+        <div class="ml-card">
+          <h4>🔍 Automated PR Review &amp; Spec Sync</h4>
+          <p>Use Claude-powered code review and multi-repo agent workflows to keep NestJS APIs, OpenAPI contracts, SignalWire telephony relays, and mobile clients synchronized without drift.</p>
+        </div>
+        <div class="ml-card">
+          <h4>📊 Custom CV Dataset &amp; VGG16</h4>
+          <p>Curated and augmented 3,750 gesture images and fine-tuned a VGG16 CNN with OpenCV hand-region pipelines for low-latency, real-time sign-language classification.</p>
+        </div>
+        <div class="ml-card">
+          <h4>🎤 Speaker · KotlinConf '23</h4>
+          <p>Presented at KotlinConf '23 on production mobile engineering — bridging applied ML, cross-platform architecture, and developer velocity for a technical audience.</p>
+        </div>
+      </div>
+
+      <!-- Applied Deep Learning Feature -->
+      <div class="ml-feature secondary">
+        <div>
+          <div class="ml-badge">● Applied Deep Learning &amp; Computer Vision</div>
+          <h3>Communicator for the Deaf &amp; Mute</h3>
           <p class="ml-desc">
             An end-to-end machine learning application designed to empower deaf and mute
             individuals in education. Combines a custom-trained convolutional neural network
@@ -1503,7 +1656,7 @@
         </div>
 
         <div class="ml-visual">
-          <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+          <svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <defs>
               <linearGradient id="nodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stop-color="#4ade80"/>
@@ -1548,33 +1701,6 @@
             <text x="260" y="290" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="JetBrains Mono">Output</text>
             <text x="160" y="30"  fill="#4ade80" font-size="13" text-anchor="middle" font-family="JetBrains Mono" font-weight="600">CNN · VGG16</text>
           </svg>
-        </div>
-      </div>
-
-      <div class="ml-cards">
-        <div class="ml-card">
-          <h4>📊 Custom Dataset Engineering</h4>
-          <p>Curated, labeled, and augmented a 3,750-image dataset for sign language gestures — handling class balance, lighting variance, and background diversity for robust generalization.</p>
-        </div>
-        <div class="ml-card">
-          <h4>🧠 Transfer Learning with VGG16</h4>
-          <p>Fine-tuned VGG16 on top of ImageNet pre-trained weights, freezing early conv blocks and retraining the classifier head for sign recognition with high accuracy on a small dataset.</p>
-        </div>
-        <div class="ml-card">
-          <h4>📷 Real-time Computer Vision</h4>
-          <p>OpenCV pipeline for hand region detection, frame normalization, and live inference — feeding processed frames into the CNN for low-latency on-device gesture classification.</p>
-        </div>
-        <div class="ml-card">
-          <h4>🎙️ Speech ↔ Sign Bridge</h4>
-          <p>Two-way communication: Google Speech API converts spoken language to text, while sign-language gestures are recognized and translated back to text — enabling fluid conversation.</p>
-        </div>
-        <div class="ml-card">
-          <h4>🚀 Currently Driving AI at Pinwheel</h4>
-          <p>Beyond research projects, I'm actively integrating Claude into our engineering lifecycle — automating peer code review and accelerating engineering productivity.</p>
-        </div>
-        <div class="ml-card">
-          <h4>🎤 Speaker · KotlinConf '23</h4>
-          <p>Spoke at KotlinConf '23 on production mobile engineering — bridging applied ML, mobile platforms, and developer experience for a technical audience.</p>
         </div>
       </div>
     </div>
@@ -1633,33 +1759,50 @@
 
         <article class="project-card">
           <div class="project-icon">🏠</div>
-          <h3>Pinwheel Home (Backend)</h3>
+          <h3>Pinwheel Home · Cloud &amp; VoIP</h3>
           <p>
-            Backend services supporting the Pinwheel Home product — built with TypeScript and
-            NestJS. Cross-functional work alongside mobile, designing APIs and shipping features
-            end-to-end.
+            Cloud telephony microservices powering the screen-free kids' landline — SIP/VoIP call
+            approval workflows, multi-carrier E911 routing (SignalWire &amp; RedSky), CNAM
+            registration, voicemail notifications, and Stripe billing.
           </p>
           <div class="tags">
-            <span class="tag">TypeScript</span>
             <span class="tag">NestJS</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">REST</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">SIP / VoIP</span>
+            <span class="tag">SignalWire</span>
+            <span class="tag">Stripe</span>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-icon">🤖</div>
-          <h3>AI in the Dev Lifecycle</h3>
+          <h3>Agentic Dev &amp; QA Tooling</h3>
           <p>
-            Driving AI integration into our engineering workflow at Pinwheel — using Claude
-            for automated peer code review and other repetitive engineering tasks to ship
-            faster with higher quality.
+            End-to-end AI engineering stack combining Claude Code, MCP servers, Graphify AST
+            knowledge graphs, custom agent skills/hooks, automated PR reviews, and ARTEMIS
+            real-device mobile verification.
           </p>
           <div class="tags">
-            <span class="tag">Claude</span>
-            <span class="tag">Code Review</span>
-            <span class="tag">Dev Tooling</span>
-            <span class="tag">Automation</span>
+            <span class="tag">Claude Code</span>
+            <span class="tag">MCP</span>
+            <span class="tag">Graphify AST</span>
+            <span class="tag">ARTEMIS</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">🛡️</div>
+          <h3>Serverless Safety &amp; Fulfillment</h3>
+          <p>
+            Event-driven AWS Lambda pipelines handling granular image-moderation safety thresholds,
+            device-targeted caregiver alerts, Cognito custom auth flows, and subscription schedule
+            rollovers.
+          </p>
+          <div class="tags">
+            <span class="tag">AWS Lambda</span>
+            <span class="tag">Cognito</span>
+            <span class="tag">Serverless</span>
+            <span class="tag">TypeScript</span>
           </div>
         </article>
       </div>
@@ -1673,34 +1816,68 @@
 
       <div class="skills-grid">
         <div class="skill-group">
+          <h4>AI &amp; Agentic Workflows</h4>
+          <div class="skill-list">
+            <span class="skill">Claude Code</span>
+            <span class="skill">Google Antigravity</span>
+            <span class="skill">Gemini</span>
+            <span class="skill">MCP Servers</span>
+            <span class="skill">Graphify (AST Graphs)</span>
+            <span class="skill">Custom Agent Skills &amp; Hooks</span>
+            <span class="skill">ARTEMIS Mobile AI QA</span>
+            <span class="skill">AI Code Review</span>
+            <span class="skill">Context Engineering</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Backend, Cloud &amp; Telecom</h4>
+          <div class="skill-list">
+            <span class="skill">NestJS</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">TypeORM</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">AWS Lambda</span>
+            <span class="skill">AWS Cognito</span>
+            <span class="skill">SIP / VoIP</span>
+            <span class="skill">SignalWire</span>
+            <span class="skill">RedSky E911</span>
+            <span class="skill">Stripe Billing</span>
+            <span class="skill">OpenAPI / Swagger</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
           <h4>Languages</h4>
           <div class="skill-list">
             <span class="skill">Kotlin</span>
             <span class="skill">TypeScript</span>
             <span class="skill">Java</span>
-            <span class="skill">Dart</span>
             <span class="skill">Swift</span>
+            <span class="skill">Python</span>
+            <span class="skill">Dart</span>
+            <span class="skill">SQL</span>
           </div>
         </div>
 
         <div class="skill-group">
-          <h4>Platforms</h4>
+          <h4>Mobile &amp; Wearables</h4>
           <div class="skill-list">
             <span class="skill">Android</span>
             <span class="skill">Wear OS</span>
-            <span class="skill">Kotlin Multiplatform</span>
+            <span class="skill">Kotlin Multiplatform (KMP)</span>
+            <span class="skill">Compose Multiplatform</span>
+            <span class="skill">Jetpack Compose</span>
+            <span class="skill">iOS</span>
             <span class="skill">Flutter</span>
-            <span class="skill">Node.js</span>
-            <span class="skill">NestJS</span>
           </div>
         </div>
 
         <div class="skill-group">
-          <h4>Machine Learning</h4>
+          <h4>Applied Machine Learning</h4>
           <div class="skill-list">
-            <span class="skill">Python</span>
-            <span class="skill">Keras</span>
             <span class="skill">TensorFlow</span>
+            <span class="skill">Keras</span>
             <span class="skill">CNN / VGG16</span>
             <span class="skill">Transfer Learning</span>
             <span class="skill">OpenCV</span>
@@ -1710,65 +1887,50 @@
         </div>
 
         <div class="skill-group">
-          <h4>AI & Productivity</h4>
+          <h4>Architecture &amp; Product</h4>
           <div class="skill-list">
-            <span class="skill">Claude</span>
-            <span class="skill">AI Code Review</span>
-            <span class="skill">Dev Workflow Automation</span>
-            <span class="skill">LLM Integration</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4>Product & Process</h4>
-          <div class="skill-list">
-            <span class="skill">Requirements Gathering</span>
-            <span class="skill">Feature Design</span>
-            <span class="skill">Ticket Scoping</span>
-            <span class="skill">Cross-team Communication</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4>Architecture</h4>
-          <div class="skill-list">
-            <span class="skill">MVVM</span>
-            <span class="skill">MVI</span>
-            <span class="skill">Composable</span>
             <span class="skill">Clean Architecture</span>
-            <span class="skill">SOLID</span>
+            <span class="skill">MVI</span>
+            <span class="skill">MVVM</span>
+            <span class="skill">Microservices</span>
+            <span class="skill">Event-Driven Pipelines</span>
+            <span class="skill">Requirements &amp; Specs</span>
+            <span class="skill">Ticket Scoping</span>
           </div>
         </div>
 
         <div class="skill-group">
-          <h4>CI / CD</h4>
+          <h4>Testing &amp; Verification</h4>
+          <div class="skill-list">
+            <span class="skill">Jest</span>
+            <span class="skill">Nock</span>
+            <span class="skill">JUnit</span>
+            <span class="skill">MockK</span>
+            <span class="skill">Mockito</span>
+            <span class="skill">ARTEMIS Device QA</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>CI / CD &amp; DevOps</h4>
           <div class="skill-list">
             <span class="skill">GitHub Actions</span>
+            <span class="skill">Serverless Framework</span>
+            <span class="skill">AWS ECS</span>
             <span class="skill">Bitrise</span>
             <span class="skill">Fastlane</span>
             <span class="skill">Jenkins</span>
-            <span class="skill">Bitbucket</span>
             <span class="skill">Git</span>
           </div>
         </div>
 
         <div class="skill-group">
-          <h4>Testing</h4>
+          <h4>SDKs &amp; Libraries</h4>
           <div class="skill-list">
-            <span class="skill">JUnit</span>
-            <span class="skill">Mockito</span>
-            <span class="skill">MockK</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4>SDKs & Libraries</h4>
-          <div class="skill-list">
-            <span class="skill">Jetpack Compose</span>
             <span class="skill">Coroutines</span>
             <span class="skill">Flow</span>
-            <span class="skill">Retrofit</span>
             <span class="skill">Ktor</span>
+            <span class="skill">Retrofit</span>
             <span class="skill">GraphQL</span>
             <span class="skill">Room</span>
             <span class="skill">Realm</span>
@@ -1777,12 +1939,11 @@
             <span class="skill">Dagger</span>
             <span class="skill">Firebase</span>
             <span class="skill">ExoPlayer</span>
+            <span class="skill">Android VPN Service</span>
             <span class="skill">Google Maps</span>
-            <span class="skill">Google Cast</span>
             <span class="skill">StreamChat</span>
             <span class="skill">Mixpanel</span>
             <span class="skill">Snowplow</span>
-            <span class="skill">Stripe</span>
           </div>
         </div>
       </div>
@@ -1827,8 +1988,9 @@
       <div class="section-label" style="text-align: center;">// Contact</div>
       <h2>Let's build something.</h2>
       <p>
-        I'm currently open to interesting opportunities — especially around mobile, wearables,
-        or anything where performance matters. Drop me a line.
+        I'm open to impactful engineering conversations and opportunities — across mobile &amp;
+        wearables, backend &amp; cloud telephony systems, or AI-accelerated product engineering
+        where reliability and performance matter. Drop me a line.
       </p>
       <div class="contact-links">
         <a href="mailto:jhnaiem96@gmail.com" class="btn btn-primary">
